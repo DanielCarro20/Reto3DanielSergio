@@ -10,7 +10,7 @@ public class reto3 {
 		System.out.println(funciones1.generarApodo("Esmeralda"));
 
 		
-		System.out.println(funciones2.contarPalabras("Hola Pola Caliente", sc));
+		System.out.println(funciones2.contarPalabras("Hola Hola Napola", sc));
 		System.out.println(funciones2.invertirFrase("Hola estamos en Zaragoza", sc));
 		System.out.println(funciones2.palabraLarga("Hola somos los Zaragozanos", sc));
 	}
