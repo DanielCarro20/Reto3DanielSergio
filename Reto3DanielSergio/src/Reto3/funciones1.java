@@ -11,18 +11,6 @@ public class funciones1 {
 		return nombre;
 	}
 
-	public static String longitudMenor(String nombre) {
-		int menor = 0;
-		if (nombre.length() < menor.length()) {
-			menor = nombre;
-		}
-
-	}
-
-	public static int primerNombre(String nombre) {
-
-	}
-
 	public static String generarApodo(String nombre) {
 		int longitud = nombre.length();
 		if (longitud < 4) {
@@ -36,10 +24,11 @@ public class funciones1 {
 
 	public static void menu1(Scanner Sc) {
 		Scanner sc = new Scanner(System.in);
+		String palabra = "";
 
 		do {
 			System.out.println("Introduce un nombre hasta que haya una cadena vacía: ");
-			String palabra = sc.nextLine();
+			palabra = sc.nextLine();
 
 		} while (palabra == " ");
 
